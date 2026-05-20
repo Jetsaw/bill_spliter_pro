@@ -1,0 +1,10 @@
+{
+  "name": "Travel Bill Splitter",
+  "short_name": "Trip Split",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f3ec",
+  "theme_color": "#2563eb",
+  "description": "Split travel bills using receipt OCR, food photos, item assignment and multi-currency settlement.",
+  "icons": []
+}
